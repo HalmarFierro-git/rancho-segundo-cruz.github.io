@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería — Rancho Segundo Cruz</title>
+  <meta name="description" content="Galería de fotos de Rancho Segundo Cruz: el rancho, la playa de Huehuete y nuestros platos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <svg class="logo-fish" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6 24c6-10 18-14 28-10-2 4-2 6 0 10-10 4-22 0-28-10z" fill="#E2622E"/>
+          <path d="M34 14c4 3 6 7 6 10s-2 7-6 10c2-4 2-6 0-10s-2-6 0-10z" fill="#E2622E"/>
+          <circle cx="13" cy="22" r="1.6" fill="#143638"/>
+        </svg>
+        <span>
+          Rancho Segundo Cruz
+          <small>Playa Huehuete · Carazo</small>
+        </span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="contacto.html">Ubicación &amp; contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="contacto.html" class="btn btn-outline nav-cta">Reservar mesa</a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO GALERÍA ===================== -->
+  <section class="gallery-hero">
+    <div class="container">
+      <span class="eyebrow">Así se vive Rancho Segundo Cruz</span>
+      <h1>Galería</h1>
+      <p>El rancho, la playa de Huehuete y algunos de nuestros platos. Toca cualquier foto para verla en grande.</p>
+    </div>
+  </section>
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="gallery">
+    <div class="container gallery-grid">
+
+      <div class="gallery-item w2 h2" data-caption="Vista del rancho desde la playa, al atardecer.">
+        <div class="ph-img tone-sea" style="background-image:url('img/galeria-rancho-atardecer.jpg')" data-label="img/galeria-rancho-atardecer.jpg"></div>
+      </div>
+
+      <div class="gallery-item" data-caption="Pargo rojo frito entero, recién salido de la cocina.">
+        <div class="ph-img tone-coral" style="background-image:url('img/galeria-pargo-1.jpg')" data-label="img/galeria-pargo-1.jpg"></div>
+      </div>
+
+      <div class="gallery-item" data-caption="Mesas bajo el rancho de palma, listas para recibir comensales.">
+        <div class="ph-img" style="background-image:url('img/galeria-mesas.jpg')" data-label="img/galeria-mesas.jpg"></div>
+      </div>
+
+      <div class="gallery-item w2" data-caption="La orilla de Playa Huehuete, a pasos del restaurante.">
+        <div class="ph-img tone-sea" style="background-image:url('img/galeria-playa.jpg')" data-label="img/galeria-playa.jpg"></div>
+      </div>
+
+      <div class="gallery-item" data-caption="Mariscada Segundo Cruz, para compartir en grupo.">
+        <div class="ph-img tone-coral" style="background-image:url('img/galeria-mariscada.jpg')" data-label="img/galeria-mariscada.jpg"></div>
+      </div>
+
+      <div class="gallery-item h2" data-caption="Cocina abierta, preparando el pescado del día.">
+        <div class="ph-img" style="background-image:url('img/galeria-cocina.jpg')" data-label="img/galeria-cocina.jpg"></div>
+      </div>
+
+      <div class="gallery-item" data-caption="Camarones al ajillo recién servidos.">
+        <div class="ph-img tone-coral" style="background-image:url('img/galeria-camarones.jpg')" data-label="img/galeria-camarones.jpg"></div>
+      </div>
+
+      <div class="gallery-item" data-caption="Atardecer sobre el mar, visto desde nuestras mesas.">
+        <div class="ph-img tone-sea" style="background-image:url('img/galeria-atardecer-mar.jpg')" data-label="img/galeria-atardecer-mar.jpg"></div>
+      </div>
+
+      <div class="gallery-item w2" data-caption="Familias disfrutando un día de playa y almuerzo en el rancho.">
+        <div class="ph-img" style="background-image:url('img/galeria-familias.jpg')" data-label="img/galeria-familias.jpg"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" role="dialog" aria-label="Imagen ampliada" aria-modal="true">
+    <button class="lightbox-prev" aria-label="Foto anterior">&#8249;</button>
+    <div class="lightbox-content">
+      <div class="ph-img lightbox-frame" data-label=""></div>
+      <p class="lightbox-caption"></p>
+    </div>
+    <button class="lightbox-next" aria-label="Foto siguiente">&#8250;</button>
+    <button class="lightbox-close" aria-label="Cerrar">&times;</button>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo">
+            <svg class="logo-fish" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M6 24c6-10 18-14 28-10-2 4-2 6 0 10-10 4-22 0-28-10z" fill="#F2A65A"/>
+              <path d="M34 14c4 3 6 7 6 10s-2 7-6 10c2-4 2-6 0-10s-2-6 0-10z" fill="#F2A65A"/>
+            </svg>
+            <span>Rancho Segundo Cruz</span>
+          </div>
+          <p>Restaurante frente al mar en Playa Huehuete, Carazo, Nicaragua. Pargo rojo y mariscos frescos todos los días.</p>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html">Ubicación &amp; contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul class="footer-links">
+            <li>Playa Huehuete, Carazo, Nicaragua</li>
+            <li><a href="tel:+50500000000">+505 0000 0000</a></li>
+            <li><a href="https://wa.me/50500000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Rancho Segundo Cruz. Todos los derechos reservados.</span>
+        <span>Playa Huehuete, Carazo, Nicaragua</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

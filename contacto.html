@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubicación &amp; contacto — Rancho Segundo Cruz</title>
+  <meta name="description" content="Cómo llegar a Rancho Segundo Cruz en Playa Huehuete, Carazo, Nicaragua. Horarios, teléfono y mapa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <svg class="logo-fish" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6 24c6-10 18-14 28-10-2 4-2 6 0 10-10 4-22 0-28-10z" fill="#E2622E"/>
+          <path d="M34 14c4 3 6 7 6 10s-2 7-6 10c2-4 2-6 0-10s-2-6 0-10z" fill="#E2622E"/>
+          <circle cx="13" cy="22" r="1.6" fill="#143638"/>
+        </svg>
+        <span>
+          Rancho Segundo Cruz
+          <small>Playa Huehuete · Carazo</small>
+        </span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="galeria.html">Galería</a></li>
+          <li><a href="contacto.html">Ubicación &amp; contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="contacto.html" class="btn btn-outline nav-cta">Reservar mesa</a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO CONTACTO ===================== -->
+  <section class="contact-hero">
+    <div class="container">
+      <span class="eyebrow">Te esperamos en la playa</span>
+      <h1>Ubicación &amp; contacto</h1>
+      <p>Playa Huehuete, Carazo, Nicaragua. Escríbenos para reservar mesa, grupos grandes o eventos.</p>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section class="contact">
+    <div class="container contact-grid">
+
+      <!-- Información -->
+      <div class="contact-info">
+        <div class="contact-info-block reveal">
+          <h3>Dirección</h3>
+          <p>Rancho Segundo Cruz, frente a la playa, Playa Huehuete, Carazo, Nicaragua.</p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <h3>Teléfono &amp; WhatsApp</h3>
+          <p><a href="tel:+50500000000">+505 0000 0000</a></p>
+          <p><a href="https://wa.me/50500000000" target="_blank" rel="noopener">Escribir por WhatsApp</a></p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <h3>Horario</h3>
+          <table class="hours-table">
+            <tr><td>Lunes a viernes</td><td>10:00 am – 6:00 pm</td></tr>
+            <tr><td>Sábados</td><td>9:00 am – 7:00 pm</td></tr>
+            <tr><td>Domingos &amp; feriados</td><td>8:00 am – 7:00 pm</td></tr>
+          </table>
+          <p style="margin-top:10px; font-size:.85rem;">Horario puede extenderse en temporada alta y feriados nacionales.</p>
+        </div>
+
+        <div class="contact-info-block reveal">
+          <h3>Síguenos</h3>
+          <ul class="footer-links" style="gap:8px;">
+            <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mapa + formulario -->
+      <div>
+        <div class="reveal">
+          <iframe
+            class="map-frame"
+            src="https://www.google.com/maps?q=Playa+Huehuete,+Carazo,+Nicaragua&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de ubicación de Rancho Segundo Cruz en Playa Huehuete, Carazo">
+          </iframe>
+          <p class="form-note" style="margin-top:10px;">
+            Mapa de referencia de Playa Huehuete. Cuando tengas la ubicación exacta del rancho en Google Maps,
+            reemplaza el enlace del mapa por el de "Compartir → Insertar mapa" de tu negocio para mostrar el punto exacto.
+          </p>
+        </div>
+
+        <form class="contact-form reveal" aria-label="Formulario de contacto">
+          <h3>Envíanos un mensaje</h3>
+          <div class="row">
+            <div>
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div>
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono">
+            </div>
+          </div>
+          <div>
+            <label for="fecha">Fecha y hora deseada</label>
+            <input type="text" id="fecha" name="fecha" placeholder="Ej: Sábado 20, 1:00 pm">
+          </div>
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos cuántas personas son y cualquier detalle de tu visita"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+          <p class="form-feedback form-note" aria-live="polite"></p>
+          <p class="form-note">
+            Nota: este formulario es solo de interfaz. Para que los mensajes te lleguen de verdad,
+            conéctalo a un servicio como Formspree, Web3Forms o EmailJS, o cambia el botón por un
+            enlace directo a WhatsApp (ver comentarios en el código).
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo">
+            <svg class="logo-fish" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M6 24c6-10 18-14 28-10-2 4-2 6 0 10-10 4-22 0-28-10z" fill="#F2A65A"/>
+              <path d="M34 14c4 3 6 7 6 10s-2 7-6 10c2-4 2-6 0-10s-2-6 0-10z" fill="#F2A65A"/>
+            </svg>
+            <span>Rancho Segundo Cruz</span>
+          </div>
+          <p>Restaurante frente al mar en Playa Huehuete, Carazo, Nicaragua. Pargo rojo y mariscos frescos todos los días.</p>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="contacto.html">Ubicación &amp; contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul class="footer-links">
+            <li>Playa Huehuete, Carazo, Nicaragua</li>
+            <li><a href="tel:+50500000000">+505 0000 0000</a></li>
+            <li><a href="https://wa.me/50500000000" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Rancho Segundo Cruz. Todos los derechos reservados.</span>
+        <span>Playa Huehuete, Carazo, Nicaragua</span>
+      </div>
+    </div>
+  </footer>
+
+  <!--
+    SOBRE EL FORMULARIO DE CONTACTO:
+    Como este sitio es estático (sin servidor propio), el formulario no envía
+    correos por sí solo. Opciones sencillas:
+    1) Formspree (formspree.io): crea un formulario gratis y cambia el <form>
+       para que apunte a action="https://formspree.io/f/TU_ID" method="POST".
+    2) WhatsApp directo: reemplaza el botón "Enviar mensaje" por un enlace
+       <a href="https://wa.me/50500000000?text=Hola,%20quiero%20reservar...">.
+    3) EmailJS o Web3Forms: servicios gratuitos para enviar formularios desde
+       sitios estáticos sin backend.
+  -->
+
+  <script src="js/script.js"></script>
+</body>
+</html>
